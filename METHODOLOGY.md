@@ -194,3 +194,9 @@ entries are never edited.
   phase timestamps, bootstrap CIs, browser/sandbox/stealth/sustained
   protocols, control page `v1`, CI on 6h cron. Committed before any
   published results were generated.
+- **2026-12-21**: Anchor's stealth-gauntlet sessions are created with
+  Anchor's documented stealth configuration (US Anchor proxy, extra stealth,
+  CAPTCHA solver, HTTP cache kept, ad and popup blocking off) instead of a
+  plain session. Anchor's latency cycles still create a plain session, and
+  every other provider still runs its defaults in both suites. No Anchor
+  rows had been committed before this entry.

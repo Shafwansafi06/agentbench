@@ -18,7 +18,32 @@ import { cdpUrlOf, idOf } from "./sdk-shapes.js";
  * The `createBrowser()` Playwright helper fuses create+connect, which would
  * destroy phase comparability, so it is deliberately not used.
  * Auth is read from ANCHORBROWSER_API_KEY by the SDK by default.
+ *
+ * Latency cycles create a plain session. Stealth cycles create the session
+ * with STEALTH_SESSION_BODY below.
  */
+
+/**
+ * Anchor's documented configuration for sites that check for bots
+ * (https://docs.anchorbrowser.io/essentials/stealth), with recording off as
+ * in the latency cycle. A session created without these options runs
+ * without the proxy, extra stealth or CAPTCHA solving. Extra stealth works
+ * only with the Anchor proxy and needs the Growth plan.
+ */
+const STEALTH_SESSION_BODY = {
+  session: {
+    recording: { active: false },
+    proxy: { active: true, type: "anchor_proxy", country_code: "us" },
+  },
+  browser: {
+    captcha_solver: { active: true },
+    extra_stealth: { active: true },
+    keep_http_cache: { active: true },
+    adblock: { active: false },
+    popup_blocker: { active: false },
+  },
+};
+
 export class AnchorProvider implements BrowserProviderAdapter {
   readonly name = "anchor";
   readonly primitive = "browser" as const;
@@ -128,7 +153,7 @@ export class AnchorProvider implements BrowserProviderAdapter {
     return runStealthWithSteps({
       create: async () => {
         const response = (await Sessions.createSession({
-          body: { session: { recording: { active: false } } },
+          body: STEALTH_SESSION_BODY,
         } as Parameters<typeof Sessions.createSession>[0])) as { data?: unknown } & unknown;
         const session = response?.data ?? response;
         const connectUrl = cdpUrlOf(session, "anchor");
