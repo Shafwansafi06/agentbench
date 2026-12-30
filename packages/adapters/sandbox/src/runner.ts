@@ -9,6 +9,7 @@ import { makeRunId, gitHash, BENCH_VERSION } from "@agentbench/core";
 import { SolariSandboxProvider } from "./solari.js";
 import { E2BSandboxProvider } from "./e2b.js";
 import { DaytonaSandboxProvider } from "./daytona.js";
+import { HeavenSandboxProvider } from "./heaven.js";
 
 /**
  * Interleaved sandbox runner — same discipline as the browser runner:
@@ -96,6 +97,7 @@ export const SANDBOX_PROVIDERS: SandboxProviderAdapter[] = [
   new SolariSandboxProvider(),
   new E2BSandboxProvider(),
   new DaytonaSandboxProvider(),
+  new HeavenSandboxProvider(),
 ];
 
 export function resolveSandboxProviders(names: string[]): {
@@ -121,7 +123,12 @@ export function resolveSandboxProviders(names: string[]): {
   return { providers, unknown, unavailable };
 }
 
-export { SolariSandboxProvider, E2BSandboxProvider, DaytonaSandboxProvider };
+export {
+  SolariSandboxProvider,
+  E2BSandboxProvider,
+  DaytonaSandboxProvider,
+  HeavenSandboxProvider,
+};
 
 const req = createRequire(import.meta.url);
 export const version = (): string => req("./package.json").version as string;

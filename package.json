@@ -25,6 +25,7 @@
   },
   "dependencies": {
     "@daytonaio/sdk": "^0.207.1",
+    "@heavendotdev/sdk": "^0.13.2",
     "@hyperbrowser/sdk": "^0.92.3",
     "@onkernel/sdk": "^0.97.0",
     "@solarisdk/sdk": "^0.1.2",
