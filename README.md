@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)](CONTRIBUTING.md)
 [![providers](https://img.shields.io/badge/browser%20providers-6-5eead4?style=flat-square)](#providers)
-[![sandboxes](https://img.shields.io/badge/sandbox%20providers-3-e879f9?style=flat-square)](#providers)
+[![sandboxes](https://img.shields.io/badge/sandbox%20providers-4-e879f9?style=flat-square)](#providers)
 
 </div>
 
@@ -41,7 +41,7 @@ flowchart LR
         A[benchmark workflow] --> B[interleaved runner]
         B --> C[latency suite<br/>6 browser providers]
         B --> D[stealth gauntlet<br/>7 fingerprint checks]
-        B --> E[sandbox suite<br/>3 sandbox providers]
+        B --> E[sandbox suite<br/>4 sandbox providers]
     end
 
     C --> J[(data/runs/*.jsonl<br/>raw ns timestamps<br/>append-only)]
@@ -87,7 +87,7 @@ overhead.
 | Primitive | Providers | Status |
 |---|---|---|
 | 🌐 Browser | Solari · Browserbase · Steel · Kernel · Hyperbrowser · Anchor | 6 adapters |
-| 📦 Sandbox | Solari · E2B · Daytona | 3 adapters |
+| 📦 Sandbox | Solari · E2B · Daytona · Heaven | 4 adapters |
 | 🖥 Desktop | — | roadmap (Modal listed *not measured* — no Node SDK) |
 
 Every adapter implements one tiny interface and is one line in the registry.
@@ -107,7 +107,7 @@ npm run bench -- --providers solari,kernel --n 20
 
 ```bash
 # other primitives:
-npm run bench -- --primitive sandbox --providers solari,e2b,daytona --n 10
+npm run bench -- --primitive sandbox --providers solari,e2b,daytona,heaven --n 10
 npm run bench -- stealth --providers solari,kernel --n 10   # fingerprint gauntlet
 npm run bench -- --providers solari --sustained 100         # p95-degradation loop
 ```
@@ -163,7 +163,7 @@ disclose your SDK version and plan tier. Full rules:
 ## Roadmap
 
 - [x] 6 browser providers: Solari, Browserbase, Steel, Kernel, Hyperbrowser, Anchor
-- [x] 3 sandbox providers: Solari, E2B, Daytona (Modal: no Node SDK — listed as not measured)
+- [x] 4 sandbox providers: Solari, E2B, Daytona, Heaven (Modal: no Node SDK — listed as not measured)
 - [x] Self-hosted control page (Vercel) + in-page PerformanceNavigationTiming isolation
 - [x] Stealth gauntlet: 7 self-contained fingerprint checks
 - [x] Sustained agent loop with p95 degradation report

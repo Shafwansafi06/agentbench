@@ -220,7 +220,7 @@ async function run(): Promise<void> {
     );
     if (unknown.length > 0) {
       console.error(
-        `unknown sandbox providers: ${unknown.join(", ")} (known: solari, e2b, daytona)`
+        `unknown sandbox providers: ${unknown.join(", ")} (known: solari, e2b, daytona, heaven)`
       );
       process.exit(1);
     }

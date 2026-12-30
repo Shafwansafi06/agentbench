@@ -82,11 +82,12 @@ jobs:
           SOLARI_API_KEY: ${{ secrets.SOLARI_API_KEY }}
           E2B_API_KEY: ${{ secrets.E2B_API_KEY }}
           DAYTONA_API_KEY: ${{ secrets.DAYTONA_API_KEY }}
+          HEAVEN_API_KEY: ${{ secrets.HEAVEN_API_KEY }}
         run: |
           if [ "${{ inputs.quick }}" = "true" ]; then
-            npm run bench -- --region ubuntu-latest --primitive sandbox --providers solari,e2b,daytona --n 2 --warmup 1
+            npm run bench -- --region ubuntu-latest --primitive sandbox --providers solari,e2b,daytona,heaven --n 2 --warmup 1
           else
-            npm run bench -- --region ubuntu-latest --primitive sandbox --providers solari,e2b,daytona --n ${{ inputs.n || 30 }} --warmup 3
+            npm run bench -- --region ubuntu-latest --primitive sandbox --providers solari,e2b,daytona,heaven --n ${{ inputs.n || 30 }} --warmup 3
           fi
 
       - name: Summarize + commit raw data
