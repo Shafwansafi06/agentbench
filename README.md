@@ -11,7 +11,7 @@
 [![GitHub Actions](https://img.shields.io/badge/cron-every%206h-2088FF?style=flat-square&logo=githubactions&logoColor=white)](.github/workflows/benchmark.yml)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)](CONTRIBUTING.md)
-[![providers](https://img.shields.io/badge/browser%20providers-6-5eead4?style=flat-square)](#providers)
+[![providers](https://img.shields.io/badge/browser%20providers-7-5eead4?style=flat-square)](#providers)
 [![sandboxes](https://img.shields.io/badge/sandbox%20providers-3-e879f9?style=flat-square)](#providers)
 
 </div>
@@ -39,7 +39,7 @@ so anyone can clone the repo and recompute every number.
 flowchart LR
     subgraph CI["⏰ GitHub Actions · 6h cron"]
         A[benchmark workflow] --> B[interleaved runner]
-        B --> C[latency suite<br/>6 browser providers]
+        B --> C[latency suite<br/>7 browser providers]
         B --> D[stealth gauntlet<br/>7 fingerprint checks]
         B --> E[sandbox suite<br/>3 sandbox providers]
     end
@@ -86,7 +86,7 @@ overhead.
 
 | Primitive | Providers | Status |
 |---|---|---|
-| 🌐 Browser | Solari · Browserbase · Steel · Kernel · Hyperbrowser · Anchor | 6 adapters |
+| 🌐 Browser | Solari · Browserbase · Steel · Kernel · Hyperbrowser · Anchor · TinyFish | 7 adapters |
 | 📦 Sandbox | Solari · E2B · Daytona | 3 adapters |
 | 🖥 Desktop | — | roadmap (Modal listed *not measured* — no Node SDK) |
 
@@ -162,7 +162,7 @@ disclose your SDK version and plan tier. Full rules:
 
 ## Roadmap
 
-- [x] 6 browser providers: Solari, Browserbase, Steel, Kernel, Hyperbrowser, Anchor
+- [x] 7 browser providers: Solari, Browserbase, Steel, Kernel, Hyperbrowser, Anchor, TinyFish
 - [x] 3 sandbox providers: Solari, E2B, Daytona (Modal: no Node SDK — listed as not measured)
 - [x] Self-hosted control page (Vercel) + in-page PerformanceNavigationTiming isolation
 - [x] Stealth gauntlet: 7 self-contained fingerprint checks
