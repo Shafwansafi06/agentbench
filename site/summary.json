@@ -1,40 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T07:02:13.457Z",
+  "generated_at": "2027-01-01T19:59:22.289Z",
   "control_page_filter": "browser rows only; url must contain vercel.app (current control page)",
   "skipped_non_control_rows": 78,
   "aggregates": [
     {
       "provider": "hyperbrowser",
       "primitive": "browser",
-      "runs": 16910,
-      "cycles": 16910,
-      "success_rate": 0.9999408633944411,
+      "runs": 16960,
+      "cycles": 16960,
+      "success_rate": 0.9999410377358491,
       "full_round_trip_ms": {
         "p50": 1300.97143,
-        "p95": 1708.4882149999999,
-        "p99": 2138.800169839997,
+        "p95": 1708.3370683,
+        "p99": 2137.9985938399973,
         "ci95_p95": [
-          1702.2154979999991,
-          1714.8468401999999
+          1701.302845199999,
+          1714.685173
         ]
       },
       "phases_ms": {
         "session_create": {
-          "p50": 275.525172,
-          "p95": 392.52924159999986
+          "p50": 275.540499,
+          "p95": 392.4282447999999
         },
         "cdp_connect": {
           "p50": 541.993255,
-          "p95": 817.8467204
+          "p95": 817.9587653
         },
         "first_navigation": {
-          "p50": 272.69701,
-          "p95": 349.1226514
+          "p50": 272.56895,
+          "p95": 349.09220409999995
         },
         "teardown": {
           "p50": 46.345892,
-          "p95": 76.2239956
+          "p95": 76.22188009999999
         }
       },
       "nav_breakdown_ms": {
@@ -43,15 +43,15 @@
         "tls": 11.1,
         "ttfb": 3.3,
         "content": 16.6,
-        "dom_content_loaded": 218.7
+        "dom_content_loaded": 218.6
       }
     },
     {
       "provider": "kernel",
       "primitive": "browser",
-      "runs": 16910,
-      "cycles": 16910,
-      "success_rate": 0.18089887640449437,
+      "runs": 16960,
+      "cycles": 16960,
+      "success_rate": 0.18036556603773585,
       "full_round_trip_ms": {
         "p50": 1291.600733,
         "p95": 6656.415897899999,
@@ -91,34 +91,34 @@
     {
       "provider": "solari",
       "primitive": "browser",
-      "runs": 16912,
-      "cycles": 16912,
-      "success_rate": 0.9714995269631032,
+      "runs": 16962,
+      "cycles": 16962,
+      "success_rate": 0.9715835396769249,
       "full_round_trip_ms": {
-        "p50": 874.83746,
-        "p95": 1472.3322179499992,
-        "p99": 1789.2043016799967,
+        "p50": 875.9945545,
+        "p95": 1473.4071318,
+        "p99": 1787.3452476799969,
         "ci95_p95": [
-          1453.7834691499995,
-          1489.0104968999995
+          1454.21842365,
+          1490.44782
         ]
       },
       "phases_ms": {
         "session_create": {
-          "p50": 417.454276,
-          "p95": 796.8755041499999
+          "p50": 418.1729395,
+          "p95": 797.677953
         },
         "cdp_connect": {
-          "p50": 159.836016,
-          "p95": 248.45650999999998
+          "p50": 159.95109250000002,
+          "p95": 249.0254995
         },
         "first_navigation": {
-          "p50": 142.9155235,
-          "p95": 246.60244854999996
+          "p50": 142.991807,
+          "p95": 246.56734804999994
         },
         "teardown": {
-          "p50": 72.543747,
-          "p95": 219.34641429999996
+          "p50": 72.456658,
+          "p95": 219.18117374999997
         }
       },
       "nav_breakdown_ms": {
@@ -127,86 +127,86 @@
         "tls": 27.6,
         "ttfb": 14.9,
         "content": 8.3,
-        "dom_content_loaded": 74.4
+        "dom_content_loaded": 74.5
       }
     },
     {
       "provider": "steel",
       "primitive": "browser",
-      "runs": 16911,
-      "cycles": 16911,
-      "success_rate": 0.9950328188752883,
+      "runs": 16961,
+      "cycles": 16961,
+      "success_rate": 0.9949885030363775,
       "full_round_trip_ms": {
-        "p50": 1759.969534,
-        "p95": 6574.654510300001,
-        "p99": 12109.083684940026,
+        "p50": 1757.901079,
+        "p95": 6571.12508475,
+        "p99": 12101.45652575,
         "ci95_p95": [
-          6421.092808699996,
-          6758.400572999997
+          6417.99760425,
+          6754.272367
         ]
       },
       "phases_ms": {
         "session_create": {
-          "p50": 447.238498,
-          "p95": 2282.322542
+          "p50": 447.921717,
+          "p95": 2265.78379
         },
         "cdp_connect": {
-          "p50": 851.8345,
-          "p95": 3629.1229267999997
+          "p50": 850.7615935,
+          "p95": 3624.7546331999997
         },
         "first_navigation": {
-          "p50": 207.309056,
-          "p95": 474.8517503999987
+          "p50": 206.96194400000002,
+          "p95": 473.33513400000004
         },
         "teardown": {
-          "p50": 74.644979,
-          "p95": 241.44331379999994
+          "p50": 74.8768955,
+          "p95": 241.1923789499998
         }
       },
       "nav_breakdown_ms": {
-        "dns": 92.6,
+        "dns": 92.4,
         "tcp": 9,
         "tls": 7.4,
         "ttfb": 2.1,
         "content": 11.8,
-        "dom_content_loaded": 151.4
+        "dom_content_loaded": 151
       }
     },
     {
       "provider": "solari",
       "primitive": "sandbox",
-      "runs": 10152,
-      "cycles": 10152,
-      "success_rate": 0.9664105594956659,
+      "runs": 10182,
+      "cycles": 10182,
+      "success_rate": 0.9665095266155962,
       "full_round_trip_ms": {
-        "p50": 1081.060398,
-        "p95": 1813.9635105,
-        "p99": 2229.4483512999977,
+        "p50": 1082.154221,
+        "p95": 1815.492107,
+        "p99": 2227.719575200002,
         "ci95_p95": [
           1779.655475,
-          1846.0250285
+          1846.119135
         ]
       },
       "phases_ms": {
         "create": {
-          "p50": 166.2485435,
-          "p95": 364.13040969999975
+          "p50": 166.5425245,
+          "p95": 364.02405884999996
         },
         "first_exec": {
-          "p50": 276.614508,
-          "p95": 493.048332
+          "p50": 276.885556,
+          "p95": 494.26213
         },
         "exec_overhead": {
-          "p50": 102.707185,
-          "p95": 168.56480549999998
+          "p50": 102.798407,
+          "p95": 168.605778
         },
         "filesystem_write_1mb": {
-          "p50": 384.379261,
-          "p95": 707.2257915
+          "p50": 384.611845,
+          "p95": 711.701978
         },
         "teardown": {
-          "p50": 116.030017,
-          "p95": 179.58221889999993
+          "p50": 115.840553,
+          "p95": 179.43441349999992
         }
       },
       "nav_breakdown_ms": {}
@@ -244,8 +244,8 @@
     {
       "provider": "solari",
       "primitive": "stealth",
-      "runs": 3288,
-      "cycles": 3288,
+      "runs": 3298,
+      "cycles": 3298,
       "success_rate": 1,
       "full_round_trip_ms": {
         "p50": null,
@@ -274,8 +274,8 @@
     {
       "provider": "hyperbrowser",
       "primitive": "stealth",
-      "runs": 3382,
-      "cycles": 3382,
+      "runs": 3392,
+      "cycles": 3392,
       "success_rate": 1,
       "full_round_trip_ms": {
         "p50": null,
@@ -304,8 +304,8 @@
     {
       "provider": "steel",
       "primitive": "stealth",
-      "runs": 3361,
-      "cycles": 3361,
+      "runs": 3371,
+      "cycles": 3371,
       "success_rate": 1,
       "full_round_trip_ms": {
         "p50": null,
@@ -319,14 +319,14 @@
       "phases_ms": {},
       "nav_breakdown_ms": {},
       "stealth": {
-        "pass_rate": 0.6060271177795724,
+        "pass_rate": 0.6067720472941476,
         "checks": {
           "webdriver_leak": 1,
           "languages_present": 1,
-          "plugins_present": 0.12109491222850342,
+          "plugins_present": 0.12370216552951646,
           "chrome_object": 1,
           "permissions_consistent": 0,
-          "webgl_gpu": 0.12109491222850342,
+          "webgl_gpu": 0.12370216552951646,
           "ua_platform_consistent": 1
         }
       }
